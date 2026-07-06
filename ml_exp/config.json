@@ -1,7 +1,7 @@
 {
-  "model_name": "baseline_model",
-  "learning_rate": 0.001,
-  "batch_size": 32,
-  "epochs": 10,
+  "model_name": "best_model_experiment",
+  "learning_rate": 0.0005,
+  "batch_size": 64,
+  "epochs": 25,
   "optimizer": "adam"
 }
